@@ -4,6 +4,7 @@
 ## Azure Networking
 * [Azure Networking Product Page](https://azure.microsoft.com/en-us/product-categories/networking/)
 * [Azure Networking Documentation](https://docs.microsoft.com/en-us/azure/networking/)
+* [Network topology diagrams](../03-labs/networking/network-topologies.md)
 
 ## VNET - Virtual Network documentation
 * [VNET Documentation](https://docs.microsoft.com/en-us/azure/virtual-network/)

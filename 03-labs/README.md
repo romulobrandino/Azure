@@ -25,6 +25,7 @@ Virtual machines and container instances.
 
 ### [networking/](networking)
 Virtual networks, VPN gateways, and Private Link.
+- [network-topologies.md](networking/network-topologies.md) — diagrams of common Azure network topologies
 - [create-vnets.azcli](networking/create-vnets.azcli), [simple-vnet.ps1](networking/simple-vnet.ps1), [simple-vnet-az.azcli](networking/simple-vnet-az.azcli), [simple-vnet-az.sh](networking/simple-vnet-az.sh) — basic VNet/subnet creation (CLI, PowerShell, Bash)
 - [vng-active-active-2-vnets.azcli](networking/vng-active-active-2-vnets.azcli), [vng-active-active-2-vnets.ps1](networking/vng-active-active-2-vnets.ps1) — active-active VPN gateways with BGP across two VNets (incomplete/reference notes)
 - [active-active-documentation.md](networking/active-active-documentation.md) — reference links for active-active VPN gateway design
